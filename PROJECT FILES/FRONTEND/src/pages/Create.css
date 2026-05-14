@@ -1,0 +1,172 @@
+/* ===== BACKGROUND ===== */
+.bg2 {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #020617, #0f172a);
+  padding: 20px;
+}
+
+/* ===== CARD ===== */
+.backgroundwhite {
+  width: 100%;
+  max-width: 400px;
+
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(14px);
+
+  border-radius: 18px;
+  padding: 30px 25px;
+
+  box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+}
+
+/* ===== HEADER ===== */
+.bg_3_3 {
+  text-align: center;
+}
+
+.title_2 {
+  font-size: 13px;
+  color: #94a3b8;
+  letter-spacing: 1px;
+}
+
+.hr {
+  margin: 10px 0;
+  border: none;
+  height: 1px;
+  background: #334155;
+}
+
+/* ===== TITLE ===== */
+.login_2_2 {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.login1 {
+  font-size: 22px;
+  font-weight: 600;
+  color: white;
+}
+
+/* ===== INPUT SECTION ===== */
+.input_2_2 {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* ===== INPUT ===== */
+.input_dumy_dumy,
+.input_dumy_dumy1 {
+  width: 100%;
+  padding: 12px 14px;
+
+  border-radius: 10px;
+  border: none;
+  outline: none;
+
+  background: rgba(255,255,255,0.1);
+  color: white;
+
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.input_dumy_dumy::placeholder,
+.input_dumy_dumy1::placeholder {
+  color: #cbd5f5;
+}
+
+.input_dumy_dumy:focus,
+.input_dumy_dumy1:focus {
+  background: rgba(255,255,255,0.15);
+  box-shadow: 0 0 6px rgba(99,102,241,0.5);
+}
+
+/* ===== BUTTON ===== */
+.but_2_21 {
+  margin-top: 25px;
+}
+
+.login_2_gym1 {
+  width: 100%;
+  padding: 12px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(90deg, #6366f1, #3b82f6);
+  color: white;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login_2_gym1:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(99,102,241,0.4);
+}
+
+/* ===== BACK BUTTON ===== */
+.backe {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.back {
+  font-size: 14px;
+  color: #94a3b8;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.back:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* Mobile */
+@media (max-width: 480px) {
+  .backgroundwhite {
+    padding: 20px;
+  }
+
+  .login1 {
+    font-size: 18px;
+  }
+
+  .input_dumy_dumy,
+  .input_dumy_dumy1 {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .login_2_gym1 {
+    padding: 10px;
+    font-size: 14px;
+  }
+}
+
+/* Tablet */
+@media (min-width: 481px) and (max-width: 768px) {
+  .backgroundwhite {
+    max-width: 420px;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  .backgroundwhite {
+    max-width: 400px;
+  }
+}

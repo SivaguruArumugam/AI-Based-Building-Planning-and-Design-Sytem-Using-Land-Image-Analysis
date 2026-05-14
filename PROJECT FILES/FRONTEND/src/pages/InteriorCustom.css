@@ -1,0 +1,102 @@
+/* ===== WRAPPER ===== */
+.interiorcustom-wrapper {
+  padding: 40px;
+  background: #0f172a;
+  min-height: 100vh;
+  color: #ffffff;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== FLOOR & ROOM SECTIONS ===== */
+.floor-section {
+  margin-top: 30px;
+}
+
+.room-section {
+  margin-top: 25px;
+}
+
+/* ===== FURNITURE GRID ===== */
+.furniture-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 20px;
+  margin-top: 15px;
+}
+
+.furniture-card {
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.furniture-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.furniture-card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* ===== PREVIEW SECTION ===== */
+.preview-section {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.preview-img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 12px;
+  margin-top: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.preview-img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* ===== BUTTON ROW ===== */
+.btn-row {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.next-btn {
+  background: #2563eb;
+  border: none;
+  padding: 12px 25px;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.next-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .interiorcustom-wrapper {
+    padding: 20px;
+  }
+
+  .furniture-card img {
+    height: 100px;
+  }
+
+  .preview-img {
+    max-width: 100%;
+  }
+}

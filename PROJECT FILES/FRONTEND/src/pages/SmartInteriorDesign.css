@@ -1,0 +1,159 @@
+/* ================= WRAPPER ================= */
+.smart-interior-wrapper {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: linear-gradient(135deg,#eef2ff,#f8fafc,#f0f9ff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: "Inter", sans-serif;
+  animation: fadeIn 0.6s ease;
+}
+
+/* ================= TITLE ================= */
+.smart-interior-title {
+  text-align: center;
+  font-size: clamp(1.8rem,2.5vw,2.5rem);
+  font-weight: 700;
+  margin-bottom: 8px;
+  background: linear-gradient(90deg,#2563eb,#7c3aed);
+  /* -webkit-background-clip: text; */
+  -webkit-text-fill-color: transparent;
+}
+
+.smart-interior-sub {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* ================= FLOOR SECTION ================= */
+.smart-floor-section {
+  width: 100%;
+  max-width: 1000px;
+  margin-bottom: 35px;
+  padding: 25px;
+  border-radius: 18px;
+  background: rgba(255,255,255,0.75);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+  animation: slideUp 0.5s ease;
+}
+
+.smart-floor-title {
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* ================= ROOM BLOCK ================= */
+.smart-room-block {
+  margin-bottom: 25px;
+}
+
+.smart-room-title {
+  margin-bottom: 12px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* ================= FURNITURE GRID ================= */
+.smart-furniture-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(140px,1fr));
+  gap: 15px;
+}
+
+.smart-furniture-card {
+  background: rgba(255,255,255,0.8);
+  border-radius: 14px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: transform 0.35s, box-shadow 0.35s;
+  cursor: pointer;
+}
+
+.smart-furniture-card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 18px 30px rgba(0,0,0,0.15);
+}
+
+.smart-furniture-img {
+  width: 100%;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 6px;
+  transition: transform 0.3s;
+}
+
+.smart-furniture-card:hover .smart-furniture-img {
+  transform: scale(1.05);
+}
+
+.smart-furniture-name {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* ================= PREVIEW ================= */
+.smart-preview-section {
+  width: 100%;
+  max-width: 1000px;
+  margin-top: 40px;
+  padding: 25px;
+  border-radius: 18px;
+  background: linear-gradient(135deg,#eff6ff,#f0fdf4);
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+}
+
+.smart-preview-img {
+  margin-top: 15px;
+  max-width: 650px;
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.smart-preview-img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 18px 35px rgba(0,0,0,0.18);
+}
+
+/* ================= BUTTONS ================= */
+.smart-btn-row {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.smart-next-btn {
+  padding: 14px 34px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(90deg,#16a34a,#22c55e);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 10px 25px rgba(34,197,94,0.4);
+}
+
+.smart-next-btn:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 14px 30px rgba(34,197,94,0.5);
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
+@keyframes slideUp { from {opacity:0; transform:translateY(30px);} to {opacity:1; transform:translateY(0);} }
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px){
+  .smart-floor-section { padding: 18px; }
+  .smart-furniture-img { height: 90px; }
+}

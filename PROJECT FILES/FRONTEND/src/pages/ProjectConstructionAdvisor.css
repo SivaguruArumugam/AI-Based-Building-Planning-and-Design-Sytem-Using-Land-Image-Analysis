@@ -1,0 +1,170 @@
+/* ================= PAGE WRAPPER ================= */
+.pca-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+  color: #f1f5f9;
+}
+
+/* ================= CARD ================= */
+.pca-card {
+  width: 100%;
+  max-width: 950px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 35px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+  transition: 0.3s ease, transform 0.2s ease;
+}
+
+.pca-card:hover {
+  transform: translateY(-3px);
+}
+
+/* ================= TITLE ================= */
+.pca-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #111827;
+}
+
+/* ================= MONTH GRID ================= */
+.pca-months {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(70px, 1fr));
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.pca-month {
+  padding: 12px 0;
+  text-align: center;
+  border-radius: 12px;
+  background: #f3f4f6;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease, transform 0.2s ease;
+  border: 2px solid transparent;
+}
+
+.pca-month:hover {
+  background: #e5e7eb;
+  transform: translateY(-2px);
+}
+
+/* Best Months Highlight */
+.pca-month.best {
+  background: #d1fae5;
+  border: 2px solid #10b981;
+}
+
+/* Selected Month */
+.pca-month.active {
+  background: #2563eb;
+  color: white;
+  border: 2px solid #1d4ed8;
+}
+
+/* ================= STATIC SECTION ================= */
+.pca-static {
+  background: #f9fafb;
+  padding: 15px 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  border-left: 5px solid #10b981;
+}
+
+.pca-static h3 {
+  margin-bottom: 8px;
+  color: #111827;
+}
+
+/* ================= DYNAMIC SECTION ================= */
+.pca-dynamic {
+  background: #f3f4f6;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.pca-dynamic h3 {
+  margin-bottom: 15px;
+  color: #111827;
+}
+
+/* ================= INFO ROWS ================= */
+.pca-row {
+  padding: 8px 0;
+  font-size: 15px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.pca-row:last-child {
+  border-bottom: none;
+}
+
+/* ================= NAVIGATION BUTTONS ================= */
+.pca-navigation {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.pca-btn {
+  flex: 1;
+  padding: 12px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease, transform 0.2s ease;
+}
+
+/* BACK BUTTON */
+.back-btn {
+  background: #e5e7eb;
+  color: #111827;
+}
+
+.back-btn:hover {
+  background: #d1d5db;
+  transform: translateY(-2px);
+}
+
+/* NEXT BUTTON */
+.next-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.next-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* ================= ANIMATION ================= */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .pca-months {
+    grid-template-columns: repeat(auto-fit, minmax(60px, 1fr));
+  }
+
+  .pca-navigation {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

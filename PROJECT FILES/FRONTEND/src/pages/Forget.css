@@ -1,0 +1,159 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== BODY WRAPPER ===== */
+.forgetdiv {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+
+  background: radial-gradient(circle at top, #020617, #000814 60%, #000);
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== CARD ===== */
+.forgetparent {
+  width: 100%;
+  max-width: 380px;
+
+  padding: 40px 30px;
+
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+}
+
+/* ===== INPUT ===== */
+.forgetparent input {
+  width: 100%;
+
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  font-size: 15px;
+
+  transition: 0.25s;
+}
+
+.forgetparent input::placeholder {
+  color: #aaa;
+}
+
+.forgetparent input:focus {
+  background: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 0 0 2px #38ef7d;
+}
+
+/* ===== BUTTON ===== */
+.forgetparent button {
+  width: 100%;
+
+  padding: 14px;
+  border-radius: 30px;
+  border: none;
+
+  background: linear-gradient(90deg, #11998e, #38ef7d);
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.forgetparent button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(56, 239, 125, 0.4);
+}
+
+/* ===== BACK BUTTON ===== */
+.forgetdiv h3 {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+
+  color: #aaa;
+  cursor: pointer;
+  font-size: 14px;
+
+  transition: 0.3s;
+}
+
+.forgetdiv h3:hover {
+  color: #38ef7d;
+}
+/* ===== TOP BAR ===== */
+.topbar {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 10px;
+}
+
+/* ===== BACK BUTTON ===== */
+.topbar h3 {
+  font-size: 14px;
+  color: #aaa;
+  cursor: pointer;
+  font-weight: 500;
+
+  transition: 0.25s;
+}
+
+.topbar h3:hover {
+  color: #38ef7d;
+  transform: translateX(-3px);
+}
+/* ===== SMALL MOBILE (<= 480px) ===== */
+@media (max-width: 480px) {
+  .forgetparent {
+    padding: 30px 20px;
+    border-radius: 15px;
+  }
+
+  .forgetparent input {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .forgetparent button {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  .forgetdiv h3 {
+    font-size: 13px;
+  }
+}
+
+/* ===== TABLET (481px - 768px) ===== */
+@media (min-width: 481px) and (max-width: 768px) {
+  .forgetparent {
+    max-width: 420px;
+    padding: 35px 25px;
+  }
+}
+
+/* ===== LARGE SCREENS (>= 1200px) ===== */
+@media (min-width: 1200px) {
+  .forgetparent {
+    max-width: 420px;
+  }
+}

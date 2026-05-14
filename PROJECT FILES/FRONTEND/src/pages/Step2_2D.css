@@ -1,0 +1,187 @@
+/* ================= WRAPPER ================= */
+.twoD-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg,#eef2ff,#f8fafc,#e0e7ff);
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  font-family: "Inter", sans-serif;
+  animation: fadeIn 0.6s ease;
+}
+
+/* ================= CARD ================= */
+.twoD-card {
+  width: 100%;
+  max-width: 1000px;
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: blur(14px);
+  border-radius: 20px;
+  padding: 35px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.1);
+  animation: slideUp 0.5s ease;
+}
+
+/* ================= TITLE ================= */
+.twoD-title {
+  text-align: center;
+  font-size: clamp(1.8rem,2.5vw,2.6rem);
+  font-weight: 700;
+  margin-bottom: 25px;
+  background: linear-gradient(90deg,#2563eb,#7c3aed);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ================= PREVIEW IMAGE ================= */
+.twoD-preview {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.twoD-image {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 16px;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.twoD-image:hover {
+  transform: scale(1.04);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+.twoD-no-image {
+  padding: 40px;
+  background: #eee;
+  border-radius: 12px;
+  color: #666;
+}
+
+/* ================= INFO ================= */
+.twoD-info {
+  margin-bottom: 25px;
+  font-size: 16px;
+}
+
+/* ================= ROOM SECTION ================= */
+.room-section {
+  margin-bottom: 30px;
+}
+
+.room-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(200px,1fr));
+  gap: 15px;
+}
+
+.room-item {
+  background: rgba(255,255,255,0.75);
+  padding: 12px 15px;
+  border-radius: 12px;
+  font-size: 14px;
+  display: flex;
+  justify-content: space-between;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.room-item:hover {
+  transform: translateX(5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+/* ================= RULES SECTION ================= */
+.rules-section {
+  margin-top: 20px;
+}
+
+.rule-item {
+  background: #f9fafc;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.rule-item label {
+  margin-right: 12px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.rule-item input {
+  margin-right: 6px;
+}
+
+.rule-item input:checked + span {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+/* ================= SAFETY SECTION ================= */
+.safety-section {
+  margin-top: 30px;
+  padding: 20px;
+  background: #f0fdf4;
+  border-radius: 12px;
+  border: 1px solid #bbf7d0;
+}
+
+.safety-section ul {
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+.safety-section li {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+/* ================= SCORE ================= */
+.rules3-score {
+  margin-top: 25px;
+  padding: 14px;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: 700;
+  animation: pulse 1.5s infinite;
+}
+
+.score-good { background:#d4f8e8; color:#1f7a4c; }
+.score-warn { background:#fff3cd; color:#856404; }
+.score-bad { background:#f8d7da; color:#842029; }
+
+/* ================= BUTTONS ================= */
+.btn-row {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.generate-btn {
+  padding: 14px 32px;
+  border: none;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.generate-btn:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 10px 25px rgba(102,126,234,0.4);
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes fadeIn { from{opacity:0} to{opacity:1} }
+@keyframes slideUp { from{opacity:0; transform:translateY(30px);} to{opacity:1; transform:translateY(0);} }
+@keyframes pulse { 0%,100%{transform:scale(1)} 50%{transform:scale(1.02)} }
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:768px){
+  .room-list { grid-template-columns: 1fr; }
+  .room-item { flex-direction: column; gap: 8px; }
+  .twoD-image { max-width: 100%; }
+}

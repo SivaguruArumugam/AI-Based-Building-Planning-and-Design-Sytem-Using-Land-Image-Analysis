@@ -1,0 +1,104 @@
+/* ===============================
+   COLOR CUSTOM PAGE
+================================= */
+
+.colorcustom-wrapper {
+  padding: 40px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #111827, #1f2937);
+  color: white;
+}
+
+.colorcustom-floor {
+  margin-top: 40px;
+}
+
+.colorcustom-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(8px);
+  padding: 25px;
+  border-radius: 16px;
+  margin-top: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.colorcustom-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  margin-top: 15px;
+}
+
+.colorcustom-options label {
+  font-size: 14px;
+}
+
+.colorcustom-options input,
+.colorcustom-options select {
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  margin-top: 5px;
+}
+
+.colorcustom-delete {
+  margin-top: 25px;
+}
+
+.colorcustom-delete-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.delete-box {
+  background: #1e293b;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.delete-box button {
+  margin-top: 8px;
+  background: #ef4444;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.delete-box button:hover {
+  background: #dc2626;
+}
+
+.colorcustom-btnrow {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.generate-btn {
+  background: #22c55e;
+  padding: 12px 30px;
+  border-radius: 10px;
+  border: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.generate-btn:hover {
+  background: #16a34a;
+}
+
+/* ===============================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+  .colorcustom-wrapper {
+    padding: 20px;
+  }
+}

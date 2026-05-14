@@ -1,0 +1,277 @@
+/* InteriorPreview.css – Premium Dark Theme */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.interior-wrapper {
+  max-width: 1300px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: radial-gradient(circle at 20% 30%, #0e0e1a, #05070f);
+  border-radius: 32px;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: #edf2f8;
+  box-shadow: 0 25px 45px -12px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(2px);
+}
+
+/* Header */
+.interior-wrapper h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #ffffff, #a0aec0, #c084fc);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  text-align: center;
+  letter-spacing: -0.3px;
+  margin-bottom: 0.25rem;
+}
+.interior-wrapper h4 {
+  text-align: center;
+  color: #94a3b8;
+  font-weight: 500;
+  margin-bottom: 2rem;
+  font-size: 0.9rem;
+  border-bottom: 1px dashed rgba(255,255,255,0.1);
+  display: inline-block;
+  width: auto;
+  padding-bottom: 0.5rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Room Cards */
+.room-preview-card {
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 24px;
+  margin-bottom: 2rem;
+  overflow: hidden;
+  transition: all 0.25s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+.room-preview-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(192, 132, 252, 0.5);
+  box-shadow: 0 15px 30px -8px rgba(0, 0, 0, 0.5);
+}
+
+.room-preview-card h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  padding: 1rem 1.2rem 0.5rem 1.2rem;
+  border-left: 4px solid #c084fc;
+  margin: 0 0 0 1.2rem;
+  color: #f1f5f9;
+  display: inline-block;
+}
+
+/* Ceiling bar */
+.ceiling-bar {
+  width: 100%;
+  transition: background-color 0.2s;
+  margin-top: 0.5rem;
+}
+
+/* Preview Image Container */
+.preview-image-container {
+  position: relative;
+  width: 100%;
+  min-height: 360px;
+  background: #1e293b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.preview-image {
+  width: 100%;
+  height: auto;
+  max-height: 420px;
+  object-fit: contain;
+  background: #f8fafc;
+  transition: transform 0.3s ease;
+}
+.preview-image:hover {
+  transform: scale(1.02);
+}
+.no-image-placeholder {
+  padding: 3rem;
+  text-align: center;
+  color: #94a3b8;
+  font-style: italic;
+}
+
+/* Wall color overlay (multiply) */
+.wall-color-overlay {
+  transition: background-color 0.2s;
+}
+
+/* Preview Details */
+.preview-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+  padding: 1rem 1.2rem;
+  background: rgba(0, 0, 0, 0.2);
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  font-size: 0.85rem;
+}
+.preview-details p {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(255,255,255,0.03);
+  padding: 0.3rem 0.8rem;
+  border-radius: 40px;
+}
+.color-swatch {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  margin-left: 6px;
+  border: 1px solid rgba(255,255,255,0.2);
+  vertical-align: middle;
+}
+
+/* Regenerate Button */
+.regenerate-wrapper {
+  padding: 1rem 1.2rem 1.5rem;
+  text-align: center;
+  border-top: 1px solid rgba(255,255,255,0.05);
+}
+.regenerate-btn {
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  border: 1px solid rgba(139, 92, 246, 0.4);
+  padding: 0.7rem 1.8rem;
+  border-radius: 60px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #cbd5e1;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  letter-spacing: 0.02em;
+}
+.regenerate-btn:hover:not(:disabled) {
+  background: #2d3a5e;
+  border-color: #c084fc;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(139,92,246,0.3);
+}
+.regenerate-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Buttons row */
+.btn-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.2rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+.back-btn, .next-btn {
+  padding: 0.9rem 2rem;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  border: none;
+  letter-spacing: 0.02em;
+}
+.back-btn {
+  background: rgba(30, 41, 59, 0.8);
+  backdrop-filter: blur(4px);
+  color: #cbd5e1;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.back-btn:hover {
+  background: #1e293b;
+  transform: translateX(-4px);
+}
+.next-btn {
+  background: linear-gradient(135deg, #8b5cf6, #6d28d9);
+  color: white;
+  box-shadow: 0 6px 14px rgba(139, 92, 246, 0.3);
+}
+.next-btn:hover {
+  transform: translateY(-3px);
+  filter: brightness(1.05);
+  box-shadow: 0 10px 20px rgba(139, 92, 246, 0.4);
+}
+
+/* Animations */
+@keyframes fadeSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.room-preview-card {
+  animation: fadeSlideUp 0.45s ease backwards;
+}
+.room-preview-card:nth-child(1) { animation-delay: 0.05s; }
+.room-preview-card:nth-child(2) { animation-delay: 0.1s; }
+.room-preview-card:nth-child(3) { animation-delay: 0.15s; }
+.room-preview-card:nth-child(4) { animation-delay: 0.2s; }
+.room-preview-card:nth-child(5) { animation-delay: 0.25s; }
+.room-preview-card:nth-child(6) { animation-delay: 0.3s; }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .interior-wrapper {
+    margin: 1rem;
+    padding: 1.2rem;
+  }
+  .interior-wrapper h2 {
+    font-size: 1.5rem;
+  }
+  .room-preview-card h3 {
+    font-size: 1.2rem;
+    margin-left: 0.5rem;
+  }
+  .preview-image-container {
+    min-height: 260px;
+  }
+  .preview-details {
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+  .btn-row {
+    flex-direction: column;
+  }
+  .back-btn, .next-btn {
+    text-align: center;
+  }
+  .regenerate-btn {
+    width: 100%;
+  }
+}
+
+/* Custom scrollbar */
+.interior-wrapper::-webkit-scrollbar {
+  width: 6px;
+}
+.interior-wrapper::-webkit-scrollbar-track {
+  background: #0f172a;
+  border-radius: 10px;
+}
+.interior-wrapper::-webkit-scrollbar-thumb {
+  background: #8b5cf6;
+  border-radius: 10px;
+}

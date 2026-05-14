@@ -1,0 +1,196 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== BACKGROUND ===== */
+.bg1 {
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* ===== CARD ===== */
+.backgroundwhite {
+  width: 100%;
+  max-width: 400px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 35px 28px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.25);
+  transition: 0.3s;
+}
+
+.backgroundwhite:hover {
+  transform: translateY(-3px);
+}
+
+/* ===== HEADER ===== */
+.bg_3_3 {
+  text-align: center;
+}
+
+.title_2 {
+  font-size: 13px;
+  color: #888;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.hr {
+  margin: 12px 0;
+  border: none;
+  height: 1px;
+  background: #e5e5e5;
+}
+
+/* ===== LOGIN TITLE ===== */
+.login_2_2 {
+  text-align: center;
+  margin: 20px 0 25px;
+}
+
+.login1 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #222;
+}
+
+/* ===== INPUT SECTION ===== */
+.input_2_2 {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ===== INPUT ===== */
+.input_dumy_dumy,
+.input_dumy_dumy1 {
+  width: 100%;
+  padding: 13px 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  background: #f9f9f9;
+}
+
+.input_dumy_dumy:focus,
+.input_dumy_dumy1:focus {
+  border-color: #2c5364;
+  background: #fff;
+  box-shadow: 0 0 6px rgba(44, 83, 100, 0.3);
+}
+
+/* ===== ACTION ROW ===== */
+.but {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6px;
+}
+
+/* ===== CREATE ACCOUNT ===== */
+.password2 {
+  font-size: 13px;
+  color: #16a34a;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.password2:hover {
+  text-decoration: underline;
+  color: #15803d;
+}
+
+/* ===== FORGET PASSWORD ===== */
+.password1 {
+  font-size: 13px;
+  color: #2563eb;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.password1:hover {
+  text-decoration: underline;
+  color: #1d4ed8;
+}
+
+/* ===== BUTTON ===== */
+.but_2_2 {
+  margin-top: 28px;
+}
+
+.login_2_gym {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #11998e, #38ef7d);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.login_2_gym:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(17, 153, 142, 0.4);
+}
+
+.login_2_gym:active {
+  transform: scale(0.98);
+}
+
+/* ===== RESPONSIVE ===== */
+
+/* Mobile */
+@media (max-width: 480px) {
+  .backgroundwhite {
+    padding: 22px 16px;
+  }
+
+  .login1 {
+    font-size: 20px;
+  }
+
+  .input_dumy_dumy,
+  .input_dumy_dumy1 {
+    padding: 11px;
+    font-size: 13px;
+  }
+
+  .login_2_gym {
+    padding: 11px;
+    font-size: 14px;
+  }
+
+  .password1,
+  .password2 {
+    font-size: 12px;
+  }
+}
+
+/* Tablet */
+@media (min-width: 481px) and (max-width: 768px) {
+  .backgroundwhite {
+    max-width: 440px;
+  }
+}
+
+/* Large Screen */
+@media (min-width: 1024px) {
+  .backgroundwhite {
+    max-width: 420px;
+  }
+}

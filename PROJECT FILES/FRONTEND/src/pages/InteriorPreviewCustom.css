@@ -1,0 +1,146 @@
+/* ================= WRAPPER ================= */
+.previewcustom-wrapper {
+  padding: 40px 20px;
+  background: #f8fafc;
+  min-height: 100vh;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ================= FLOOR ================= */
+.previewcustom-floor {
+  margin-top: 40px;
+}
+
+/* ================= ROOM CARD ================= */
+.previewcustom-room {
+  background: #ffffff;
+  padding: 25px;
+  margin-top: 25px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.previewcustom-room:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* ================= ROOM IMAGE ================= */
+.previewcustom-image {
+  margin-top: 15px;
+  padding: 15px;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  background: #f1f5f9;
+}
+
+.previewcustom-image img {
+  width: 100%;
+  max-height: 280px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.previewcustom-image img:hover {
+  transform: scale(1.03);
+}
+
+/* ================= ROOM DETAILS ================= */
+.previewcustom-details {
+  margin-top: 15px;
+  background: #f1f5f9;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #374151;
+}
+
+/* ================= FURNITURE GRID ================= */
+.previewcustom-furniture {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 15px;
+}
+
+.previewcustom-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+}
+
+.previewcustom-card:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.previewcustom-card img {
+  width: 100%;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* ================= BUTTON ROW ================= */
+.previewcustom-btnrow {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* BACK BUTTON */
+.previewcustom-back {
+  flex: 1 1 120px;
+  padding: 12px 20px;
+  background: #64748b;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.previewcustom-back:hover {
+  background: #475569;
+  transform: translateY(-2px);
+}
+
+/* NEXT BUTTON */
+.previewcustom-next {
+  flex: 1 1 120px;
+  padding: 12px 25px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.previewcustom-next:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .previewcustom-wrapper {
+    padding: 20px;
+  }
+
+  .previewcustom-btnrow {
+    flex-direction: column;
+    gap: 15px;
+  }
+}

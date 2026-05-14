@@ -1,0 +1,184 @@
+/* ===== GLOBAL ===== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+/* ===== MAIN WRAPPER ===== */
+.premium-wrapper {
+  padding: 40px 20px;
+  min-height: 100vh;
+  animation: fadeIn 1s ease;
+}
+
+/* ===== HEADER ===== */
+.premium-header {
+  text-align: center;
+  margin-bottom: 40px;
+  color: white;
+}
+
+.premium-header h1 {
+  font-size: 42px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.premium-header p {
+  font-size: 18px;
+  margin-top: 10px;
+  opacity: 0.9;
+}
+
+/* ===== MODEL PREVIEW ===== */
+.model-preview {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.model-preview img {
+  width: 70%;
+  max-width: 700px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.model-preview img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+}
+
+/* ===== ROOM CARD ===== */
+.room-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 25px;
+  margin-bottom: 30px;
+  color: white;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.room-card:hover {
+  transform: translateY(-5px);
+}
+
+.room-card h2 {
+  margin-bottom: 20px;
+  font-size: 26px;
+}
+
+/* ===== FURNITURE GRID ===== */
+.furniture-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+/* ===== FURNITURE ITEM ===== */
+.furniture-item {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 15px;
+  text-align: center;
+  transition: transform 0.3s ease, background 0.3s ease;
+  cursor: pointer;
+}
+
+.furniture-item:hover {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  transform: scale(1.05);
+}
+
+.furniture-item img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.furniture-item p {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 500;
+  color: white;
+}
+
+/* ===== FINAL PREVIEW ===== */
+.final-preview {
+  text-align: center;
+  margin-top: 40px;
+  color: white;
+}
+
+.final-preview h2 {
+  margin-bottom: 20px;
+}
+
+.final-preview img {
+  width: 75%;
+  max-width: 800px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.final-preview img:hover {
+  transform: scale(1.02);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+}
+
+/* ===== BUTTON ===== */
+.premium-btn {
+  display: block;
+  margin: 40px auto;
+  padding: 15px 40px;
+  border: none;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.premium-btn:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .premium-header h1 {
+    font-size: 28px;
+  }
+  .model-preview img {
+    width: 90%;
+  }
+  .final-preview img {
+    width: 95%;
+  }
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

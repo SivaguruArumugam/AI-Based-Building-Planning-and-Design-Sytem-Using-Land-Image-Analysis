@@ -1,0 +1,181 @@
+/* ===== CONTAINER ===== */
+.dhp-container {
+  min-height: 100vh;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== CARD ===== */
+.dhp-card {
+  width: 100%;
+  max-width: 1200px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.dhp-card:hover {
+  transform: translateY(-5px);
+}
+
+/* ===== HEADER ===== */
+.dhp-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.dhp-header h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.dhp-header p {
+  font-size: 15px;
+  color: #6b7280;
+  margin-bottom: 12px;
+}
+
+/* ===== BADGE ===== */
+.dhp-badge {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* ===== IMAGE ===== */
+.dhp-image {
+  width: 100%;
+  border-radius: 15px;
+  margin: 25px 0;
+  object-fit: cover;
+  max-height: 450px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.dhp-image:hover {
+  transform: scale(1.02);
+}
+
+/* ===== GRID INFO ===== */
+.dhp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.dhp-info {
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.dhp-info h3 {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #2563eb;
+}
+
+.dhp-line {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+/* ===== THANKS SECTION ===== */
+.dhp-thanks {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.dhp-thanks h2 {
+  margin-bottom: 10px;
+}
+
+.dhp-thanks p {
+  font-size: 14px;
+  color: #374151;
+}
+
+/* ===== BUTTONS ===== */
+.dhp-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.dhp-btn {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.download-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.download-btn:hover {
+  background: #1d4ed8;
+}
+
+.feedback-btn {
+  background: #fbbf24;
+  color: #111827;
+}
+
+.feedback-btn:hover {
+  background: #f59e0b;
+}
+
+.home-btn {
+  background: #e5e7eb;
+  color: #111827;
+}
+
+.home-btn:hover {
+  background: #d1d5db;
+}
+
+/* ===== FOOTER ===== */
+.dhp-footer {
+  text-align: center;
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .dhp-card {
+    padding: 20px;
+  }
+
+  .dhp-header h1 {
+    font-size: 24px;
+  }
+
+  .dhp-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+
+  .dhp-image {
+    max-height: 280px;
+  }
+}

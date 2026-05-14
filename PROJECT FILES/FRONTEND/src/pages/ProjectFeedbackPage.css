@@ -1,0 +1,87 @@
+/* ================= FEEDBACK PAGE WRAPPER ================= */
+.feedback-page-container {
+  max-width: 500px;
+  margin: auto;
+  padding: 40px 20px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  border-radius: 18px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+  animation: fadeIn 0.7s ease;
+}
+
+/* ================= TITLE ================= */
+.feedback-page-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #f1f5f9;
+}
+
+/* ================= INPUTS ================= */
+.feedback-page-select,
+.feedback-page-textarea {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.15);
+  color: #f1f5f9;
+  backdrop-filter: blur(6px);
+  transition: border 0.2s, background 0.2s;
+}
+
+.feedback-page-select:focus,
+.feedback-page-textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Textarea */
+.feedback-page-textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* ================= SUBMIT BUTTON ================= */
+.feedback-page-submit {
+  padding: 14px 20px;
+  width: 100%;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #10b981, #22c55e);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 8px 25px rgba(16, 185, 129, 0.4);
+  transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+}
+
+.feedback-page-submit:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(16, 185, 129, 0.5);
+  background: linear-gradient(90deg, #059669, #16a34a);
+}
+
+/* ================= ANIMATION ================= */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 480px) {
+  .feedback-page-container {
+    padding: 30px 15px;
+  }
+
+  .feedback-page-title {
+    font-size: 20px;
+  }
+}
