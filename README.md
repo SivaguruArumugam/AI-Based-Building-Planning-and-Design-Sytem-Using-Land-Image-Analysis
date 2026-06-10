@@ -1,246 +1,412 @@
 # 🏗️ AI-Based Building Planning and Design System Using Land Image Analysis
 
-> 🧠 An AI-powered platform that transforms land analysis into intelligent building planning, feasibility assessment, and 3D architectural visualization using Computer Vision and Deep Learning.
+## 📖 Overview
+
+AI-Based Building Planning and Design System is an intelligent construction planning platform that leverages Artificial Intelligence (AI), Computer Vision (CV), Deep Learning (DL), and Image Processing techniques to automate the process of land analysis and building design.
+
+The system analyzes uploaded land images to classify soil types, estimate land area, determine construction feasibility, generate floor plans, create 3D building visualizations, provide interior design recommendations, and estimate construction costs. The goal is to reduce manual effort, improve planning accuracy, and provide a complete end-to-end smart construction planning solution.
 
 ---
 
-# 📌 Overview
+## 🎯 Problem Statement
 
-**AI-Based Building Planning and Design System Using Land Image Analysis** is an advanced AI-powered infrastructure planning system designed to automate and optimize the building planning process through intelligent land image analysis.
+Traditional building planning relies heavily on manual surveys, expert consultation, soil testing, and multiple disconnected software tools. These methods are time-consuming, expensive, and prone to human error.
 
-The platform combines:
+This project addresses these challenges by integrating land analysis, building planning, visualization, and cost estimation into a single AI-powered platform.
 
-* 👁️ Computer Vision
-* 🧠 Deep Learning
-* 🛰️ Geospatial Analysis
-* 🏗️ Architectural Planning
-* 🌍 Smart Infrastructure Intelligence
+---
 
-to analyze land conditions, evaluate construction feasibility, generate optimized floor plans, visualize buildings in 3D, estimate construction costs, and assist in intelligent infrastructure development.
+## 🎯 Objectives
+
+### Primary Objective
+
+Develop an AI-powered smart building planning and design system using land image analysis.
+
+### Specific Objectives
+
+* Analyze land images using Computer Vision.
+* Automatically classify soil types.
+* Estimate land area from uploaded images.
+* Generate AI-based floor plans.
+* Create interactive 3D building models.
+* Provide intelligent interior design recommendations.
+* Perform construction cost estimation.
+* Improve planning efficiency and decision-making.
 
 ---
 
 # 🚀 Key Features
 
-## 🔍 Land Image & Soil Analysis
+## 🔐 User Authentication
 
-* 📷 Analyze uploaded land images and map inputs
-* 🌱 Detect vegetation, terrain patterns, and usable land regions
-* 🧪 Soil type classification using HSV-based image analysis
-* 📐 Land area estimation and feasibility scoring
+* User Registration
+* User Login
+* JWT Authentication
+* Secure Session Management
 
----
+## 🌍 Land Image Analysis
 
-## 🏗️ Building Feasibility Analysis
+* Land Detection
+* Environmental Analysis
+* Soil Classification
+* Area Estimation
 
-* 🧠 AI-driven building eligibility prediction
-* 🏢 Construction suitability assessment
-* 📊 Foundation recommendation system
-* ⚠️ Structural risk and warning analysis
+## 🌱 Soil Classification
 
----
+Predicts soil type using image processing techniques.
 
-## 🏠 Intelligent Floor Plan Generation
+### Supported Soil Types
 
-* 📐 Automated 2D floor plan generation
-* 🏢 Smart room arrangement system
-* 🧭 Vastu-aware layout planning
-* 📏 Dynamic room scaling and dimension generation
+* Black Soil
+* Red Soil
+* Sandy Soil
+* Clay Soil
 
----
+## 📏 Land Area Estimation
 
-## 🌐 3D Architectural Visualization
+Calculates land dimensions using contour detection and image segmentation techniques.
 
-* 🏗️ Interactive 3D building rendering using Three.js
-* 💡 Realistic lighting and textures
-* 🛋️ Procedural furniture placement
-* 🎮 User-controlled navigation and exploration
+## 🏢 Building Feasibility Analysis
 
----
+Provides construction recommendations based on:
 
-## 🎨 AI Interior Design Assistant
+* Soil Type
+* Land Suitability
+* Environmental Conditions
+* Construction Feasibility
 
-* 🧠 AI-powered interior recommendation engine
-* 🎨 Color palette matching system
-* 🖼️ AI-based room style transformation
-* ✨ Smart interior enhancement using ControlNet & SAM
+## 🏠 AI Floor Plan Generation
 
----
+Automatically generates:
+
+* Room Layouts
+* Space Optimization Plans
+* Customized Building Designs
+
+## 🌐 3D Building Visualization
+
+Interactive building visualization using Three.js.
+
+Features:
+
+* Rotate
+* Zoom
+* Inspect Structure
+* Real-Time Rendering
+
+## 🎨 Interior Design Recommendation
+
+Provides:
+
+* Color Palette Suggestions
+* Theme Recommendations
+* Interior Styling Ideas
+* Furniture Planning Guidance
 
 ## 💰 Construction Cost Estimation
 
-* 📊 Automated construction cost calculation
-* 🧱 Material and structural breakdown analysis
-* 📈 ROI and profitability estimation
-* 🏦 Loan & EMI calculation support
+Calculates:
+
+* Construction Cost
+* Material Cost
+* EMI Analysis
+* Budget Planning
 
 ---
 
-## 🚧 Construction Stage Visualization
+# 🧠 Technologies Used
 
-* 🏗️ AI-generated construction stage simulation
-* 📍 Foundation → Structure → Finishing → Completion
-* 🧠 ControlNet-powered stage generation
-* 🎥 Smart project progress visualization
+## Frontend
 
----
+* React.js
+* Vite
+* HTML5
+* CSS3
+* JavaScript
 
-# 🏗️ System Workflow
+## Backend
 
-1️⃣ Upload land image or map input
-2️⃣ Perform land & soil analysis
-3️⃣ Generate feasibility recommendations
-4️⃣ Create optimized floor plans
-5️⃣ Render 2D & 3D building models
-6️⃣ Generate AI-based interior suggestions
-7️⃣ Estimate construction cost
-8️⃣ Visualize construction stages
+* FastAPI
+* Python
 
----
+## Database
 
-# 🛠️ Tech Stack
+* MySQL 8.0
 
-| Technology              | Purpose                     |
-| ----------------------- | --------------------------- |
-| 🐍 Python               | Backend & AI Logic          |
-| ⚡ FastAPI               | API Development             |
-| ⚛️ React.js             | Frontend Interface          |
-| 👁️ OpenCV              | Image Processing            |
-| 🧠 PyTorch / TensorFlow | Deep Learning               |
-| 🌐 Three.js             | 3D Visualization            |
-| 🗄️ MySQL               | Database Management         |
-| 🛰️ Google Earth Engine | Land & Elevation Analysis   |
-| 🤖 ControlNet & SAM     | AI Interior & Visualization |
-| 📊 NumPy & Pandas       | Data Processing             |
+## AI & Computer Vision
+
+* OpenCV
+* PyTorch
+* NumPy
+
+## Visualization
+
+* Three.js
 
 ---
 
 # 🏗️ System Architecture
 
-The system follows a modular AI-driven architecture consisting of:
-
-* 📷 Land Image Analysis Module
-* 🧪 Soil Classification Engine
-* 🏢 Building Feasibility Module
-* 📐 Floor Plan Generation Engine
-* 🌐 3D Visualization Module
-* 🎨 AI Interior Design System
-* 💰 Cost Estimation Engine
-* 🚧 Construction Visualization Module
-
----
-
-# 🎯 Objectives
-
-* 🏗️ Automate infrastructure planning
-* 📷 Analyze land conditions intelligently
-* 📐 Generate optimized architectural layouts
-* 🌍 Improve smart urban planning efficiency
-* ⚡ Reduce manual planning complexity
-* 🧠 Enable AI-assisted construction decision making
-
----
-
-# 🌍 Real-World Applications
-
-* 🏙️ Smart City Development
-* 🏘️ Real Estate Planning
-* 🏗️ Construction Industry
-* 📊 Urban Infrastructure Optimization
-* 🌱 Sustainable Architecture
-* 🚧 Automated Land Assessment
-* 🛰️ Smart Geospatial Planning
+```text
+User
+ │
+ ▼
+React Frontend
+ │
+ ▼
+FastAPI Backend
+ │
+ ├── Authentication Module
+ ├── Land Analysis Module
+ ├── Soil Classification Module
+ ├── Feasibility Analysis Module
+ ├── Floor Plan Generator
+ ├── Interior Design Module
+ └── Cost Estimation Module
+ │
+ ▼
+MySQL Database
+```
 
 ---
 
-# 📈 Future Enhancements
+# 📂 Project Structure
 
-* 🚁 Real-time drone image analysis
-* 🏢 Multi-floor structural simulation
-* 🧠 AI-powered structural optimization
-* ☁️ Cloud-based deployment
-* 📍 BIM & GIS integration
-* 📱 Mobile application support
-* 🥽 AR/VR architectural visualization
+```text
+AI-Building-Planner/
+│
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   └── package.json
+│
+├── backend/
+│   ├── main.py
+│   ├── database.py
+│   ├── routes/
+│   │   └── ai_logic.py
+│   ├── models/
+│   ├── services/
+│   └── utils/
+│
+├── uploads/
+├── datasets/
+├── static/
+├── requirements.txt
+└── README.md
+```
 
 ---
 
-# 🔒 Advantages
+# ⚙️ Core Algorithms
 
-✅ Faster planning and analysis
-✅ AI-assisted decision making
-✅ Intelligent land utilization
-✅ Reduced manual effort
-✅ Smart infrastructure support
-✅ Scalable architecture planning
-✅ Real-time visualization capabilities
+## 1. Soil Classification Algorithm
+
+### Workflow
+
+1. Read land image
+2. Convert image to HSV color space
+3. Extract Hue, Saturation, and Value
+4. Compute average HSV values
+5. Predict soil category
+
+### Output
+
+* Black Soil
+* Red Soil
+* Sandy Soil
+* Clay Soil
 
 ---
 
-# ⚙️ Installation
+## 2. Floor Plan Validation Algorithm
+
+### Techniques Used
+
+* Canny Edge Detection
+* Hough Line Detection
+
+### Purpose
+
+Validate uploaded floor plan images and identify structural boundaries.
+
+---
+
+## 3. Land Area Estimation Algorithm
+
+### Techniques Used
+
+* Contour Detection
+* Morphological Operations
+* Image Segmentation
+
+### Purpose
+
+Estimate land dimensions and usable construction space.
+
+---
+
+## 4. Interior Recommendation Algorithm
+
+### Techniques Used
+
+* HSV Color Matching
+* Color Similarity Analysis
+
+### Purpose
+
+Recommend suitable interior themes and color palettes.
+
+---
+
+# 🔄 Application Workflow
+
+```text
+User Login
+      │
+      ▼
+Upload Land Image
+      │
+      ▼
+Land Analysis
+      │
+      ▼
+Soil Classification
+      │
+      ▼
+Area Estimation
+      │
+      ▼
+Feasibility Analysis
+      │
+      ▼
+Floor Plan Generation
+      │
+      ▼
+3D Building Visualization
+      │
+      ▼
+Interior Design Suggestions
+      │
+      ▼
+Cost Estimation
+      │
+      ▼
+Final Report Generation
+```
+
+---
+
+# 💻 Software Requirements
+
+| Component            | Requirement        |
+| -------------------- | ------------------ |
+| Operating System     | Windows 10 / Linux |
+| Programming Language | Python             |
+| Frontend             | React.js           |
+| Backend              | FastAPI            |
+| Database             | MySQL 8.0          |
+| AI Framework         | PyTorch            |
+| Image Processing     | OpenCV             |
+| Visualization        | Three.js           |
+
+---
+
+# 🖥️ Hardware Requirements
+
+| Component | Minimum Requirement |
+| --------- | ------------------- |
+| Processor | Intel Core i5       |
+| RAM       | 8 GB                |
+| Storage   | 10 GB Free Space    |
+| GPU       | Optional NVIDIA GPU |
+
+---
+
+# 🔧 Installation & Setup
+
+## Clone Repository
 
 ```bash
-# Clone the repository
-git clone https://github.com/SivaguruArumugam/BuildVision-AI.git
+git clone https://github.com/your-username/AI-Building-Planner.git
+cd AI-Building-Planner
+```
 
-# Navigate into project
-cd BuildVision-AI
+## Backend Setup
 
-# Install dependencies
+```bash
+cd backend
+
+python -m venv venv
+
+# Windows
+venv\Scripts\activate
+
+# Linux
+source venv/bin/activate
+
 pip install -r requirements.txt
 
-# Start backend server
 uvicorn main:app --reload
+```
 
-# Start frontend
+## Frontend Setup
+
+```bash
+cd frontend
+
 npm install
+
 npm run dev
 ```
 
 ---
 
-# 🤝 Contribution
+# 📊 Expected Outcomes
 
-Contributions are welcome.
+* Automated soil classification
+* Accurate land area estimation
+* AI-generated floor plans
+* Interactive 3D building visualization
+* Intelligent interior design suggestions
+* Construction cost prediction
+* Reduced manual effort
+* Faster project planning
+* Improved decision-making accuracy
 
-1️⃣ Fork the repository
-2️⃣ Create a feature branch
-3️⃣ Commit your changes
-4️⃣ Push to your branch
-5️⃣ Open a Pull Request
+---
+
+# 🔮 Future Enhancements
+
+* AR/VR Building Visualization
+* Mobile Application Support
+* Advanced Deep Learning Models
+* Smart Material Recommendations
+* Real-Time Collaboration
+* Municipal Approval Integration
+* Live Material Price Updates
+* Cloud Deployment
+* IoT-Based Construction Monitoring
+
+---
+
+# 👨‍💻 Team Members
+
+* Ajai R
+* Anand P
+* Parasuraman G
+* Sivaguru A
+
+Department of Computer Science and Engineering
+
+K.S.K College of Engineering and Technology
+
+Thanjavur, Tamil Nadu, India
 
 ---
 
 # 📜 License
 
-This project is licensed under the **MIT License**.
+This project is developed for academic, educational, and research purposes.
 
----
-
-# 👨‍💻 Author
-
-## Sivaguru Arumugam
-
-🚀 Passionate about:
-
-* Artificial Intelligence
-* Machine Learning
-* Computer Vision
-* Smart Infrastructure Systems
-* AI-Powered Automation
-
----
-
-# ⭐ Support
-
-If you found this project useful:
-
-🌟 Star the repository
-🍴 Fork the project
-📢 Share with others
-
----
-
-# 🔥 Final Tagline
-
-> 🧠 “Transforming land intelligence into smart architectural planning using Artificial Intelligence, Computer Vision, and 3D Visualization.”
+© 2026 AI-Based Building Planning and Design System Team. All Rights Reserved.
